@@ -5,7 +5,7 @@ match_qc.py: match QC agent. Claude reviews the uncertain Google <-> inspection 
         --input  gs://<bucket>/silver/link_review_candidates/city=chicago \
         --out    gs://<bucket>/silver/link_review/city=chicago \
         [--backend claude-code|api] [--model claude-opus-5-5] [--batch-size 50] [--limit N] \
-        [--labels agents/match_qc/labels_eric_50.csv] [--only-labeled]
+        [--labels agents/match_qc/label_sheet_50_filled_manual.csv] [--only-labeled]
 
 What it does
 - Reads the review candidates (one row per pair, with a reason code from the matching rules).

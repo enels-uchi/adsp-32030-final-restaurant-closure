@@ -17,6 +17,8 @@ import pandas as pd
 
 DEMO = {"Dos Ricco's Mexican Kitchen": ("0x880fcf3e5577d03f:0xe70da29f5132dbf8", "2019-06-01", "2019-09-04"),
         "Four Belly Asian Street Food": ("0x880fd3aed1701c35:0x1f75fa33eb983d72", "2019-03-01", "2019-08-19")}
+NOTES = {"Dos Ricco's Mexican Kitchen": [("2015-06-01", "first Google review")],
+         "Four Belly Asian Street Food": [("2016-03-29", "city relicensed\n(new owner/concept?)")]}
 COLORS = {"At risk": "#B85042", "OK": "#D9A441", "Successful": "#5E8C6A"}
 
 
@@ -49,7 +51,10 @@ def main():
         ax.set_ylim(0, 1.02); ax.set_title(n, loc="left", fontsize=12, fontweight="bold")
         ax.set_ylabel("riskier than"); ax.yaxis.set_major_formatter(PercentFormatter(1.0))
         ax.spines[["top", "right"]].set_visible(False)
-        ax.text(pd.Timestamp("2017-01-15"), 0.92, "2017 test year", fontsize=8, color="#6b6560")
+        ax.text(pd.Timestamp("2017-07-01"), 0.55, "2017\ntest year", fontsize=9, color="#6b6560", ha="center")
+        for when, label in NOTES.get(n, []):
+            ax.axvline(pd.Timestamp(when), color="#8a837c", ls="-.", lw=1)
+            ax.text(pd.Timestamp(when), 0.32, " " + label, fontsize=8, color="#6b6560")
         ax.text(ax.get_xlim()[0], 0.81, " At risk band (top 20%)", fontsize=8, color="#B85042")
     fig.tight_layout()
     fig.savefig(os.path.join(out, "demo_risk_history.png"), dpi=160)
