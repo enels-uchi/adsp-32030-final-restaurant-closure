@@ -1,0 +1,32 @@
+# secrets: never commit
+.reviewer_salt
+*.key
+*-key.json
+service-account*.json
+.env
+env.sh
+
+# data and outputs: they live in GCS, not the repo
+*.json.gz
+*.parquet
+curated*/
+bronze/
+silver/
+gold/
+validation/
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# local / runtime
+.ipynb_checkpoints/
+.pytest_cache/
+*.zip
+agents/**/.claude/tool-log.txt

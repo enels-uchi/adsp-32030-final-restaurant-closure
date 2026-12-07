@@ -1,0 +1,7 @@
+streamlit==1.65.0
+pymongo>=4.6
+pandas
+numpy
+altair>=5
+pydeck>=0.9
+python-dotenv
