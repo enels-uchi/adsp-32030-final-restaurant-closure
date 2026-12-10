@@ -143,7 +143,7 @@
 
 ❯ /export                                                                       
   ⎿  Conversation exported to
-     /home/nelseric15/final-project/restaurant-closure/agents/atlas_analyst/2026
+     ~/final-project/restaurant-closure/agents/atlas_analyst/2026
      -12-07-221106-check-naha-as-a-demo-example-1-compare-its-g.txt
 
 ❯ Check "Dos Ricco's Mexican Kitchen" as the main demo example. (1) Compare its 
@@ -520,5 +520,5 @@
 
 ❯ /export                                                                       
   ⎿  Conversation exported to
-     /home/nelseric15/final-project/restaurant-closure/agents/atlas_analyst/2026
+     ~/final-project/restaurant-closure/agents/atlas_analyst/2026
      -12-07-221941-check-naha-as-a-demo-example-1-compare-its-g.txt

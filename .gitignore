@@ -30,3 +30,4 @@ venv/
 .pytest_cache/
 *.zip
 agents/**/.claude/tool-log.txt
+agents/atlas_analyst/2026-*.txt
