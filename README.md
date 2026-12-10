@@ -7,6 +7,7 @@ MongoDB MCP server.
 ADSP 32030 Scalable Data Systems & AI Pipelines · final project · Eric Nelson
 
 **Live dashboard:** https://rc-dashboard-708218020868.us-central1.run.app (read-only; data as of April 2021)
+Live through December 2026 (hosted on a Google Cloud trial).
 
 ---
 

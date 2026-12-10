@@ -15,9 +15,9 @@ import os
 import sys
 
 INDEX = "reviews_text"
-DEFINITION = {"mappings": {"dynamic": False, "fields": {
-    "text": {"type": "string"},
-    "resp_text": {"type": "string"},
+DEFINITION = {"mappings": {"dynamic": False, "fields": {      # English stemming, as the dashboard's search expects
+    "text": {"type": "string", "analyzer": "lucene.english"},
+    "resp_text": {"type": "string", "analyzer": "lucene.english"},
     "restaurant_name": {"type": "string"},
 }}}
 
